@@ -1,0 +1,27 @@
+{
+  "name": "guess_number_game-reactnative",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "@expo/vector-icons": "^15.0.2",
+    "expo": "~58.1.5",
+    "expo-font": "^58.0.12",
+    "expo-linear-gradient": "^58.0.4",
+    "expo-splash-screen": "~58.0.16",
+    "expo-status-bar": "~58.0.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native": "0.88.2",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-web": "^0.21.4"
+  },
+  "scripts": {
+    "start": "expo start",
+    "startpublic": "expo start --tunnel",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "private": true
+}
+
